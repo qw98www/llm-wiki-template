@@ -1,0 +1,11 @@
+.venv/
+.cache/
+**/__pycache__/
+*.pyc
+.DS_Store
+raw/**
+sources/**
+!raw/.gitkeep
+!sources/.gitkeep
+!raw/README.md
+!sources/README.md

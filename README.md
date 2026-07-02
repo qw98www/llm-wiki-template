@@ -18,6 +18,19 @@ It does not contain domain knowledge, customer data, or source materials.
 4. Start adding sources into `raw/` and `sources/`.
 5. Maintain synthesized pages in `wiki/`.
 
+## Versioning
+
+- Current template version is stored in `VERSION`.
+- Release notes are tracked in `CHANGELOG.md`.
+- Upgrade steps are tracked in `MIGRATION.md`.
+- Release policy is documented in `RELEASE.md`.
+
+To bump version quickly:
+
+```bash
+scripts/bump_version.sh patch
+```
+
 ## Core Principle
 
 Use `raw/` and `sources/` as evidence/provenance layers.
